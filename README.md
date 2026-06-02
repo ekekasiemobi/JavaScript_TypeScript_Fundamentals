@@ -129,7 +129,7 @@ A string stores text values.
 Example:
 
 ```js
-let name = "John";
+let name = "Kassie";
 ```
 
 ##### Number
@@ -194,7 +194,7 @@ Template literals are strings written using backticks `` ` ``, allowing variable
 Example:
 
 ```js
-let name = "John";
+let name = "Kassie";
 console.log(`Hello ${name}`);
 ```
 
@@ -247,7 +247,7 @@ Default parameters allow a function parameter to have a default value if no argu
 Example:
 
 ```js
-function greet(name = "Guest") {
+function greet(name = "Kassie") {
   return `Hello ${name}`;
 }
 ```
@@ -295,7 +295,7 @@ Destructuring allows values to be extracted from arrays or objects into variable
 Example:
 
 ```js
-const person = { name: "John", age: 20 };
+const person = { name: "Kassie", age: 20 };
 const { name, age } = person;
 ```
 
@@ -384,7 +384,7 @@ Features like arrow functions, destructuring, classes, modules, async/await, and
 ### 1. Create variables to store your name, age, and favorite programming language. Print them using a template literal.
 
 ```js
-const name = "John";
+const name = "Kassie";
 const age = 25;
 const favoriteLanguage = "JavaScript";
 
@@ -416,7 +416,7 @@ function greetUser(name) {
   return `Hello, ${name}!`;
 }
 
-console.log(greetUser("Sarah"));
+console.log(greetUser("Kassie"));
 ```
 
 ---
